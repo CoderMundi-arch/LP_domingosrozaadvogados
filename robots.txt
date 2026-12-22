@@ -1,0 +1,4 @@
+# PREVIA. Na publicacao: trocar por "Allow: /" e descomentar o sitemap.
+User-agent: *
+Disallow: /
+# Sitemap: https://DOMINIO-A-DEFINIR/sitemap.xml
