@@ -70,7 +70,7 @@
   });
 
   /* Cabeçalho e botão flutuante */
-  var top = $('.top'), wa = $('.wa'), panel = $('.contato__panel'), lastY = 0;
+  var top = $('.top'), wa = $('.wa'), panel = $('.contato__panel'), aviso = $('.penha__aviso'), lastY = 0;
   function onScroll() {
     var y = window.scrollY, vh = window.innerHeight;
     top.classList.toggle('is-solid', y > vh * 0.7);
@@ -79,7 +79,9 @@
       lastY = y;
     }
     var end = panel.getBoundingClientRect().top < vh - 40;
-    wa.classList.toggle('is-off', y < vh * 0.8 || end);
+    /* nunca cobre os telefones 190 e 180 */
+    var av = aviso.getBoundingClientRect(), sos = av.top < vh - 10 && av.bottom > vh - 96;
+    wa.classList.toggle('is-off', y < vh * 0.8 || end || sos);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -241,6 +243,11 @@
 
   /* Como trabalhamos: os itens sobem em sequência */
   gsap.from('.casa__como h3, .casa__como li', { y: 26, opacity: 0, duration: 0.9, ease: 'expo.out', stagger: 0.07, scrollTrigger: { trigger: '.casa__como ul', start: 'top 86%', once: true } });
+
+  /* Lei Maria da Penha: o nome se ergue, as fitas do monograma derivam atrás */
+  gsap.from('.penha__nome .ln > span', { yPercent: 108, duration: 1.4, ease: 'expo.out', stagger: 0.12, scrollTrigger: { trigger: '.penha__nome', start: 'top 84%', once: true } });
+  gsap.fromTo('.penha__mono', { yPercent: -10 }, { yPercent: 14, ease: 'none', scrollTrigger: { trigger: '.penha__crime', start: 'top bottom', end: 'bottom top', scrub: true } });
+  gsap.from('.penha__quando li', { y: 22, opacity: 0, duration: 0.9, ease: 'expo.out', stagger: 0.07, scrollTrigger: { trigger: '.penha__quando', start: 'top 80%', once: true } });
 
   mm.add('(min-width: 900px)', function () {
     /* Abordagem: percurso horizontal */

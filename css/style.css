@@ -142,6 +142,29 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
 .casa figure img{width:100%;height:114%;object-fit:cover;object-position:50% 20%}
 .casa__a img{position:absolute;inset:0}
 
+/* Destaque: Direito Criminal e Lei Maria da Penha */
+.penha{color:#fff;background:var(--blue)}
+.penha__crime{position:relative;overflow:clip;display:grid;grid-template-columns:7fr 5fr;gap:clamp(48px,8vw,150px);align-items:end;padding:var(--y) var(--x)}
+.penha__mono{position:absolute;right:-9vw;top:-12%;width:62vw;height:auto;aspect-ratio:448/434;fill:#2b569f}
+.penha__intro,.penha__quando{position:relative}
+.penha__label{margin-bottom:18px;font-weight:500;color:#dbe5f8}
+.penha h2{font-size:clamp(2.125rem,4.4vw,4.5rem)}
+.penha__intro>p:last-child{margin-top:30px;max-width:33em;font-size:1.25rem;color:#e6edfa}
+.penha__quando h3{font-size:clamp(1.625rem,2.3vw,2.25rem);margin-bottom:22px}
+.penha__quando li{padding:19px 0;border-top:1px solid rgba(255,255,255,.34);font-size:1.1875rem;line-height:1.4}
+.penha__lei{background:var(--blue-deep);display:grid;grid-template-columns:4fr 4fr 4fr;gap:clamp(36px,4.6vw,84px) clamp(28px,4vw,72px);padding:clamp(72px,8vw,136px) var(--x)}
+.penha__nome{grid-column:1/-1;font-size:10.9vw;line-height:1;letter-spacing:-.035em;white-space:nowrap}
+.penha__nome .ln{display:inline-block;vertical-align:top}
+.penha__texto{font:400 clamp(1.375rem,1.75vw,1.75rem)/1.36 var(--serif)}
+.penha__lado{border-top:1px solid rgba(255,255,255,.34);padding-top:20px}
+.penha__lado h4{margin:0;font:400 clamp(1.375rem,1.75vw,1.75rem)/1.2 var(--serif);text-wrap:balance}
+.penha__lado p{margin-top:14px;color:#e6edfa}
+.penha__aviso{display:grid;grid-template-columns:5fr 7fr;background:#fff;color:var(--text);padding:clamp(28px,3vw,52px) var(--x);gap:clamp(28px,4vw,72px)}
+.penha__aviso p{display:flex;align-items:center;gap:clamp(20px,2.2vw,36px);font-size:1.25rem;line-height:1.4;font-weight:500}
+.penha__aviso p+p{border-left:1px solid var(--line);padding-left:clamp(28px,4vw,72px)}
+.penha__aviso a{flex:none;font:400 clamp(3.75rem,6.6vw,7rem)/1 var(--serif);letter-spacing:-.03em;color:var(--blue);text-decoration:none}
+@media (hover:hover) and (pointer:fine){.penha__aviso a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:10px}}
+
 /* 4. Áreas */
 .areas{position:relative;background:var(--ink);color:#fff}
 .areas h2{font-size:clamp(1.75rem,2.5vw,2.5rem)}
@@ -353,6 +376,16 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
   .casa__como{padding:52px var(--x) 0}
   .casa__body{font-size:1.125rem}
   .casa__b{margin:-14vw 40vw 0 0;position:relative}
+  .penha__crime{display:block}
+  .penha__mono{width:150vw;right:-62vw;top:-4%}
+  .penha__intro>p:last-child{font-size:1.125rem;margin-top:24px}
+  .penha__quando{margin-top:52px}
+  .penha__lei{grid-template-columns:1fr;gap:34px}
+  .penha__nome{font-size:19.5vw;line-height:.98}
+  .penha__nome .ln{display:block}
+  .penha__aviso{grid-template-columns:1fr;gap:0;padding-block:12px}
+  .penha__aviso p{padding:20px 0;font-size:1.125rem;justify-content:space-between}
+  .penha__aviso p+p{border-top:1px solid var(--line);border-left:0;padding-left:0}
   .passos h2{margin:0}
   .aviso{display:block}
   .aviso__tips{grid-template-columns:1fr;gap:24px;margin-top:36px}
