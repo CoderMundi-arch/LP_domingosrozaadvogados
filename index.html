@@ -102,7 +102,6 @@
     <nav class="nav" id="menu" aria-label="Principal">
       <a href="#escritorio">Escritório</a>
       <a href="#areas">Áreas</a>
-      <a href="#gabriela">Dra. Gabriela</a>
       <a href="#atendimento">Atendimento</a>
       <a href="#conteudos">Conteúdos</a>
       <a href="#duvidas">Dúvidas</a>
@@ -158,14 +157,23 @@
   </section>
 
   <!-- 3. O ESCRITÓRIO -->
-  <section class="casa">
+  <section class="casa" aria-labelledby="t-casa">
     <div class="casa__text">
-      <p class="casa__lead" data-reveal-lines>Somos um escritório de advocacia com atuação em diversas áreas do direito, da defesa penal ao direito de família.</p>
-      <p class="casa__body">Atendemos no Centro de Nova Iguaçu e acompanhamos casos em Belford Roxo, Mesquita, Nilópolis, Queimados e na cidade do Rio de Janeiro.</p>
-      <a class="link" href="#contato"><span>Onde estamos</span></a>
+      <p class="casa__label">Sobre o escritório</p>
+      <h2 class="casa__lead" id="t-casa" data-reveal-lines>Um escritório integrado, atento ao que você precisa</h2>
+      <p class="casa__body">Ficamos no Centro de Nova Iguaçu e atuamos em diferentes áreas do Direito. Isso faz diferença porque muitas situações envolvem mais de uma delas: um divórcio, por exemplo, pode envolver também guarda, pensão e a divisão de uma empresa. Aqui, cuidamos dessas questões em conjunto.</p>
+      <p class="casa__body">Começamos por entender exatamente o que aconteceu. Depois, orientamos sobre os documentos necessários e explicamos, em linguagem simples, os caminhos possíveis para o seu caso.</p>
     </div>
     <figure class="casa__a" data-mask><img data-drift src="assets/images/escritorio-dupla.webp" srcset="assets/images/escritorio-dupla-700.webp 700w, assets/images/escritorio-dupla.webp 1400w" sizes="(max-width: 899px) 86vw, 46vw" width="1400" height="1384" alt="Retrato do ensaio do escritório: um homem de camisa branca e a Dra. Gabriela Anaide de braços cruzados" loading="lazy"></figure>
     <figure class="casa__b" data-mask><img data-drift src="assets/images/tablet-marca.webp" width="1200" height="1029" alt="Mãos segurando um tablet com a marca Domingos Roza Advogados na tela" loading="lazy"></figure>
+    <div class="casa__como">
+      <h3>Como trabalhamos</h3>
+      <ul>
+        <li><strong>Atenção</strong> Ouvimos a sua situação antes de indicar qualquer caminho.</li>
+        <li><strong>Agilidade</strong> Direcionamos o seu atendimento para a área adequada desde o primeiro contato.</li>
+        <li><strong>Transparência</strong> Você sabe o que está sendo feito, quais são os riscos e qual é a próxima etapa.</li>
+      </ul>
+    </div>
   </section>
 
   <!-- 4. ÁREAS -->
@@ -204,18 +212,6 @@
           <span class="area__img"><img src="assets/images/stock/area-previdenciario.webp" width="1000" height="1250" alt="Mãos de uma pessoa idosa, uma sobre a outra" loading="lazy" onerror="this.remove()"></span>
         </li>
       </ul>
-    </div>
-  </section>
-
-  <!-- 5. PROFISSIONAL -->
-  <section class="perfil" id="gabriela" aria-labelledby="t-perfil">
-    <p class="perfil__giant" aria-hidden="true"><span>Gabriela</span></p>
-    <img class="perfil__fig" src="assets/images/gabriela-perfil.webp" width="1240" height="1870" alt="Dra. Gabriela Anaide de braços cruzados, com um leve sorriso" loading="lazy">
-    <div class="perfil__text">
-      <h2 id="t-perfil">Gabriela Anaide Domingos Roza</h2>
-      <p>Advogada do Domingos Roza Advogados. Nas situações de urgência, o telefone que o escritório divulga é o dela: (21) 99840-4500.</p>
-      <!-- PENDENTE: incluir "OAB/RJ nº ______" e formação assim que o cliente confirmar -->
-      <a class="link" href="https://www.instagram.com/gabriela_anaide/" target="_blank" rel="noopener"><span>@gabriela_anaide no Instagram</span></a>
     </div>
   </section>
 
@@ -337,8 +333,9 @@
   <div class="rodape__top">
     <svg class="rodape__mono" aria-hidden="true"><use href="#mono"/></svg>
     <nav aria-label="Rodapé">
-      <a href="#escritorio">Escritório</a><a href="#areas">Áreas de atuação</a><a href="#gabriela">Dra. Gabriela</a><a href="#atendimento">Atendimento</a><a href="#conteudos">Conteúdos</a><a href="#duvidas">Dúvidas</a>
+      <a href="#escritorio">Escritório</a><a href="#areas">Áreas de atuação</a><a href="#atendimento">Atendimento</a><a href="#conteudos">Conteúdos</a><a href="#duvidas">Dúvidas</a>
     </nav>
+    <!-- PENDENTE: incluir "OAB/RJ nº ______" assim que o cliente confirmar -->
     <p class="rodape__legal">Este site tem caráter informativo e não substitui a consulta a um advogado. O envio de mensagem não cria relação de cliente. Publicidade em conformidade com o Código de Ética e Disciplina da OAB e o Provimento 205/2021.</p>
   </div>
   <svg class="rodape__word" role="img" aria-label="Domingos Roza Advogados"><use href="#word"/></svg>

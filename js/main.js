@@ -239,10 +239,8 @@
     gsap.fromTo(img, { yPercent: -10 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: img.parentNode, start: 'top bottom', end: 'bottom top', scrub: true } });
   });
 
-  /* Perfil: o nome atravessa por trás da figura */
-  gsap.timeline({ scrollTrigger: { trigger: '.perfil', start: 'top bottom', end: 'bottom top', scrub: true }, defaults: { ease: 'none' } })
-    .fromTo('.perfil__giant span', { xPercent: 5 }, { xPercent: -5 }, 0)
-    .fromTo('.perfil__fig', { yPercent: 7 }, { yPercent: 0, duration: 0.25 }, 0);
+  /* Como trabalhamos: os itens sobem em sequência */
+  gsap.from('.casa__como h3, .casa__como li', { y: 26, opacity: 0, duration: 0.9, ease: 'expo.out', stagger: 0.07, scrollTrigger: { trigger: '.casa__como ul', start: 'top 86%', once: true } });
 
   mm.add('(min-width: 900px)', function () {
     /* Abordagem: percurso horizontal */
