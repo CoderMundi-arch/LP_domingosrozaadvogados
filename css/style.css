@@ -170,23 +170,24 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
 .areas h2{font-size:clamp(1.75rem,2.5vw,2.5rem)}
 .areas__pin{padding:var(--y) var(--x)}
 .area{padding:28px 0;border-top:1px solid var(--line-d)}
-.area h3{font-size:clamp(2.25rem,9.6vw,3.25rem)}
+.area h3{font-size:clamp(1.875rem,8.4vw,3.25rem)}
 .area h3 button{text-align:left;letter-spacing:inherit;line-height:inherit;font-family:inherit}
-.area p{max-width:30em;margin-top:14px;color:var(--on-dark-2);font-size:1.1875rem}
+.area p{max-width:30em;margin-top:14px;color:#e3e7e9;font-size:1.125rem}
+.area p span{display:block;margin-top:6px;color:var(--on-dark-2)}
 .area__img{display:block}
 .area img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-top:22px}
 @media (min-width:900px){
-  .areas{height:430vh}
+  .areas{height:560vh}
   .areas__pin{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);grid-template-rows:auto 1fr;column-gap:clamp(40px,6vw,110px);padding:0 var(--x) 0 0}
   .areas h2{grid-column:2;padding-top:max(122px,13vh)}
   .areas__list{grid-column:2;align-self:end;padding-bottom:clamp(28px,7vh,72px)}
   .area{padding:0;border:0}
-  .area h3{font-size:clamp(2rem,min(5.3vw,7.7vh),5.25rem);line-height:1.12;color:rgba(255,255,255,.34);transition:color .4s ease}
+  .area h3{font-size:clamp(2rem,min(3.8vw,5.5vh),4rem);line-height:1.12;color:rgba(255,255,255,.34);transition:color .4s ease}
   .area.is-on h3{color:#fff}
   .area__body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--out)}
   .area__body>div{overflow:hidden}
   .area.is-on .area__body{grid-template-rows:1fr}
-  .area p{margin:4px 0 16px;opacity:0;transition:opacity .35s ease}
+  .area p{max-width:37em;margin:6px 0 16px;font-size:clamp(1.0625rem,2vh,1.1875rem);line-height:1.5;opacity:0;transition:opacity .35s ease}
   .area.is-on p{opacity:1;transition-delay:.12s}
   .area__img{position:absolute;left:0;top:0;bottom:0;width:38%;overflow:hidden;clip-path:inset(100% 0 0 0);transition:clip-path 0s .9s;z-index:0}
   .area img{width:100%;height:100%;aspect-ratio:auto;margin:0;transform:scale(1.14);transition:transform 0s .9s}
