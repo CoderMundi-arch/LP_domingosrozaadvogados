@@ -2,4 +2,18 @@
 <!-- Trocar DOMINIO-A-DEFINIR na publicacao -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://DOMINIO-A-DEFINIR/</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/o-escritorio.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/areas-de-atuacao.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/lei-maria-da-penha.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/direito-criminal.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/direito-de-familia-e-sucessoes.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/direito-do-consumidor.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/direito-previdenciario.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/direito-trabalhista.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/direito-civel.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/direito-tributario.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/pessoa-juridica.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/atendimento.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/publicacoes.html</loc></url>
+  <url><loc>https://DOMINIO-A-DEFINIR/contato.html</loc></url>
 </urlset>
