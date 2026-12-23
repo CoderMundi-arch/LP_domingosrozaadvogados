@@ -335,11 +335,11 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
   .hero__stage{background:radial-gradient(110% 60% at 56% 30%,#6a747b 0%,#3c444a 42%,#1d2125 78%,#15181b 100%)}
   .hero__mono{height:auto;width:128vw;right:-26vw;top:9svh}
   .hero__figure{height:auto;width:min(86vw,52svh);right:-3vw;top:11svh;bottom:auto}
-  .hero__shade{background:linear-gradient(0deg,#15181b 26%,rgba(21,24,27,.84) 40%,rgba(21,24,27,0) 60%)}
-  .hero__copy{position:relative;left:auto;bottom:auto;width:auto;padding:50svh var(--x) 20px}
+  .hero__shade{background:linear-gradient(0deg,#15181b 30%,rgba(21,24,27,.84) 46%,rgba(21,24,27,0) 66%)}
+  .hero__copy{position:relative;left:auto;bottom:auto;width:auto;padding:44svh var(--x) 14px}
   .hero h1{font-size:clamp(2.25rem,min(11.5vw,7.4svh),4.5rem)}
-  .hero__sub{margin-top:14px;font-size:1.0625rem}
-  .hero__act{margin-top:18px;gap:6px 24px}
+  .hero__sub{margin-top:12px;max-width:34em;font-size:1rem;line-height:1.48}
+  .hero__act{margin-top:16px;gap:6px 24px}
   .hero__act .btn{width:100%}
   .anim .portal{height:300vh}
   .anim .portal__intro{inset:auto 0 0;width:auto;padding:0 var(--x) 9svh;justify-content:flex-end}
@@ -378,5 +378,6 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
   .rodape__end span:last-child{margin-left:0}
 }
 
-@media (max-width:899px) and (max-height:700px){.hero__copy{padding-top:42svh}}
+@media (max-width:899px) and (max-height:700px){.hero__copy{padding-top:38svh}}
+@media (min-width:900px) and (max-width:1180px){.hero__sub{max-width:44vw}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
