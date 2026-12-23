@@ -3,7 +3,7 @@
   'use strict';
 
   var CONFIG = {
-    whatsapp: '5521998404500',
+    whatsapp: '5521994391218',
     mensagem: 'Olá! Conheci a Domingos Roza Advogados através do site e gostaria de obter informações sobre o atendimento jurídico.',
     recesso: { de: '2026-12-17', ate: '2027-01-03' },
     mapa: 'https://www.google.com/maps?q=' + encodeURIComponent('Av. Governador Roberto Silveira, 470, Centro, Nova Iguaçu - RJ') + '&output=embed'
