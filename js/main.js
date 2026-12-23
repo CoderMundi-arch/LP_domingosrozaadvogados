@@ -5,8 +5,7 @@
   var CONFIG = {
     whatsapp: '5521994391218',
     mensagem: 'Olá! Conheci a Domingos Roza Advogados através do site e gostaria de obter informações sobre o atendimento jurídico.',
-    recesso: { de: '2026-12-17', ate: '2027-01-03' },
-    mapa: 'https://www.google.com/maps?q=' + encodeURIComponent('Av. Governador Roberto Silveira, 470, Centro, Nova Iguaçu - RJ') + '&output=embed'
+    recesso: { de: '2026-12-17', ate: '2027-01-03' }
   };
 
   var root = document.documentElement;
@@ -94,21 +93,6 @@
     }, { rootMargin: '-45% 0px -54% 0px' }).observe(sec);
   });
 
-  /* Mapa só carrega por clique (privacidade) */
-  $('#abrir-mapa').addEventListener('click', function () {
-    var box = $('#mapa');
-    if (!box.firstChild) {
-      var f = document.createElement('iframe');
-      f.src = CONFIG.mapa;
-      f.title = 'Mapa com a localização do escritório em Nova Iguaçu';
-      f.referrerPolicy = 'no-referrer-when-downgrade';
-      box.appendChild(f);
-    }
-    box.hidden = !box.hidden;
-    $('span', this).textContent = box.hidden ? 'Mostrar mapa' : 'Ocultar mapa';
-    if (animate) ScrollTrigger.refresh();
-  });
-
   /* Áreas: a rolagem percorre a lista; clicar também leva ao item */
   var areas = $('.areas'), items = $$('.area'), current = 0;
   function setArea(i) {
@@ -142,25 +126,23 @@
   ScrollTrigger.config({ ignoreMobileResize: true });
   var mm = gsap.matchMedia();
 
-  /* Abertura: as três fitas do monograma se erguem, a figura entra na frente */
+  /* Abertura: as três fitas do monograma se erguem */
   gsap.timeline({ defaults: { ease: 'expo.out' } })
     .fromTo('.band--1', { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: 1.2 }, 0.05)
     .fromTo('.band--2', { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: 1.5 }, 0.2)
     .fromTo('.band--3', { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)', duration: 1.7 }, 0.32)
-    .fromTo('.hero__figure img', { yPercent: 7, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 1.5 }, 0.3)
     .fromTo('.hero .ln > span', { yPercent: 112 }, { yPercent: 0, duration: 1.2, stagger: 0.09 }, 0.5)
     .fromTo('.hero__sub, .hero__act', { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 1, stagger: 0.1 }, 0.95);
 
   gsap.timeline({ scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }, defaults: { ease: 'none' } })
-    .to('.hero__mono', { yPercent: 10, scale: 1.16, transformOrigin: '50% 40%' }, 0)
-    .to('.hero__figure', { yPercent: 9 }, 0)
+    .to('.hero__mono', { yPercent: 14, scale: 1.08, transformOrigin: '50% 40%' }, 0)
     .to('.hero__copy', { yPercent: -14 }, 0);
 
   /* Portal: a foto aparece dentro do monograma e a câmera atravessa a haste */
   (function () {
     var cv = $('.portal__mask'), ctx = cv.getContext('2d');
-    var path = new Path2D();
-    $$('#mono path').forEach(function (p) { path.addPath(new Path2D(p.getAttribute('d'))); });
+    /* cada fita é recortada em separado: juntas, o cruzamento delas virava um furo */
+    var paths = $$('#mono path').map(function (p) { return new Path2D(p.getAttribute('d')); });
     var paper = getComputedStyle(root).getPropertyValue('--paper').trim();
     var W, H, dpr, s0, s1, x0, y0, P = { x: 22.5, y: 262 }, state = { p: 0 };
 
@@ -188,9 +170,9 @@
       var cx = x0 + (W / 2 - x0) * k, cy = y0 + (H / 2 - y0) * k;
       ctx.globalCompositeOperation = 'destination-out';
       ctx.setTransform(s * dpr, 0, 0, s * dpr, (cx - P.x * s) * dpr, (cy - P.y * s) * dpr);
-      ctx.fill(path);
       /* fecha a emenda de 1px entre as fitas do monograma */
-      ctx.lineWidth = 0.9; ctx.stroke(path);
+      ctx.lineWidth = 0.9;
+      paths.forEach(function (f) { ctx.fill(f); ctx.stroke(f); });
     }
     size();
     var rw = window.innerWidth;
@@ -264,9 +246,7 @@
   });
 
   mm.add('(max-width: 899px)', function () {
-    /* No celular o rosto começa dentro do monograma e desce para o lugar */
-    gsap.fromTo('.portal__photo img', { yPercent: -24 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '.portal', start: 'top top', end: '+=70%', scrub: true } });
-    $$('.area img, .modo__pic').forEach(function (el) {
+    $$('.area img').forEach(function (el) {
       gsap.fromTo(el, { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)', duration: 1.1, ease: 'expo.inOut', scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
     });
     $$('.passos__list li').forEach(function (li) {
