@@ -38,6 +38,8 @@
       "image": "assets/images/og-image.jpg",
       "logo": "assets/icons/apple-touch-icon.png",
       "telephone": ["+55 21 99840-4500", "+55 21 3742-3913", "+55 21 99439-1218"],
+      "email": "atendimento@domingosrozaadvogados.com.br",
+      "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00" },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Av. Governador Roberto Silveira, 470, sala 1309, Ed. Top Commerce",
@@ -309,7 +311,6 @@
       <h3 id="t-canais">Nossos números</h3>
       <p>Mensagem de outro telefone em nome do escritório? Não responda e avise a gente.</p>
       <ul>
-        <li><a href="tel:+5521998404500">(21) 99840-4500</a><span>Dra. Gabriela, WhatsApp</span></li>
         <li><a href="tel:+5521994391218">(21) 99439-1218</a><span>Escritório</span></li>
         <li><a href="tel:+552137423913">(21) 3742-3913</a><span>Escritório, telefone fixo</span></li>
       </ul>
@@ -344,18 +345,24 @@
       <h2 id="t-contato">No Centro de Nova Iguaçu</h2>
     </div>
     <div class="contato__panel">
+      <h3 class="contato__t">Contato e plantão</h3>
       <address>
         Av. Governador Roberto Silveira, 470<br>Sala 1309, Edifício Top Commerce<br>Centro, Nova Iguaçu, RJ
       </address>
       <ul class="contato__tel">
         <li><a href="tel:+552137423913">(21) 3742-3913</a></li>
         <li><a href="tel:+5521994391218">(21) 99439-1218</a></li>
+        <li><a href="mailto:atendimento@domingosrozaadvogados.com.br"><span>atendimento<wbr>@domingosrozaadvogados<wbr>.com.br</span></a></li>
         <li><a href="https://www.instagram.com/domingosrozaadvogados/" target="_blank" rel="noopener">@domingosrozaadvogados</a></li>
       </ul>
       <div class="contato__act">
         <a class="btn btn--blue" data-wa href="https://wa.me/5521998404500"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Conversar no WhatsApp</span></a>
         <button class="btn btn--line" type="button" id="abrir-mapa"><span>Mostrar mapa</span></button>
         <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Governador+Roberto+Silveira+470+Centro+Nova+Igua%C3%A7u+RJ" target="_blank" rel="noopener"><span>Traçar rota</span></a>
+      </div>
+      <div class="contato__hora">
+        <div><h4>Horário</h4><p>Segunda a sexta-feira, das 9h às 18h</p></div>
+        <div><h4>Plantão para casos urgentes</h4><p>Fora do horário comercial, aos sábados, domingos e feriados, atendemos somente casos urgentes. O plantão tem condições próprias, informadas no contato.</p></div>
       </div>
       <div class="mapa" id="mapa" hidden></div>
     </div>
@@ -368,10 +375,11 @@
     <nav aria-label="Rodapé">
       <a href="#escritorio">Escritório</a><a href="#maria-da-penha">Lei Maria da Penha</a><a href="#areas">Áreas de atuação</a><a href="#atendimento">Atendimento</a><a href="#conteudos">Conteúdos</a><a href="#duvidas">Dúvidas</a>
     </nav>
-    <!-- PENDENTE: incluir "OAB/RJ nº ______" assim que o cliente confirmar -->
     <p class="rodape__legal">Este site tem caráter informativo e não substitui a consulta a um advogado. O envio de mensagem não cria relação de cliente. Publicidade em conformidade com o Código de Ética e Disciplina da OAB e o Provimento 205/2021.</p>
   </div>
   <svg class="rodape__word" role="img" aria-label="Domingos Roza Advogados"><use href="#word"/></svg>
+  <!-- PENDENTE: incluir <span>OAB/RJ [número]</span> depois do nome da Dra. Gabriela, assim que a cliente informar -->
+  <p class="rodape__dados"><span>Domingos Roza Advogados</span> <span>Dra. Gabriela Anaide Domingos Roza</span> <span>Av. Governador Roberto Silveira, 470, sala 1309, Ed. Top Commerce, Centro, Nova Iguaçu – RJ</span></p>
   <div class="rodape__end">
     <span>© <span id="ano">2026</span> Domingos Roza Advogados</span>
     <a href="privacidade.html">Privacidade</a>
