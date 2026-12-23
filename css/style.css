@@ -131,7 +131,7 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
 .casa__body{margin-top:22px;max-width:34em;color:var(--text-2);font-size:1.1875rem}
 .casa__lead + .casa__body{margin-top:30px}
 .casa__a{grid-column:7/13;grid-row:1;align-self:stretch;min-height:50vw;margin-bottom:-7vw;overflow:hidden;position:relative}
-.casa__b{grid-column:2/7;grid-row:2;overflow:hidden;aspect-ratio:7/6;margin:3vw -4vw 0 0;position:relative;z-index:2}
+.casa__b{grid-column:2/7;grid-row:2;overflow:hidden;aspect-ratio:1/1.06;margin:3vw -4vw 0 0;position:relative;z-index:2}
 .casa__como{grid-column:8/13;grid-row:2;padding:11vw var(--x) 0 0}
 .casa__como h3{font-size:clamp(1.625rem,2.3vw,2.25rem)}
 .casa__como ul{margin-top:24px}
@@ -309,6 +309,7 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
   .contato__act .btn{flex:1}
 }
 .rodape__dados{margin-top:clamp(32px,4vw,60px);color:#e3e7e9;font-size:1.0625rem}
+.rodape__dados--pj{margin-top:8px;color:var(--on-dark-2)}
 .rodape__dados span+span::before{content:"·";margin:0 .5em 0 .25em;color:var(--on-dark-2)}
 .rodape__end{display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;margin-top:18px;color:var(--on-dark-2);font-size:1rem}
 .rodape__end a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
