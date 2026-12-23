@@ -198,34 +198,23 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
 }
 @media (min-width:900px) and (hover:hover){.area h3 button:hover{color:#fff}}
 
-/* 6. Abordagem */
-.modo{position:relative;background:var(--paper)}
-.modo__pin{padding:var(--y) var(--x)}
-.modo__mono{display:none}
-.modo__item{margin-top:56px}
-.modo__item h3{font-size:clamp(3.5rem,18vw,6rem);line-height:.95;color:var(--ink)}
-.modo__item p{margin-top:16px;max-width:25em;color:var(--text-2);font-size:1.1875rem}
-.modo__pic{margin-top:48px;overflow:hidden}
-.modo__pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+/* 6. Abordagem: a foto acompanha a rolagem entre a palavra e a explicação */
+.modo{background:var(--paper);padding:var(--y) var(--x)}
+.modo__corpo{margin-top:36px}
+.modo__pic{overflow:hidden;aspect-ratio:4/5}
+.modo__pic img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.modo__lista{margin-top:36px}
+.modo__lista li{padding:26px 0;border-top:1px solid var(--line)}
+.modo__lista h3{font-size:clamp(2.75rem,13.5vw,4.5rem);line-height:1;color:var(--ink)}
+.modo__lista p{margin-top:14px;max-width:26em;color:var(--text-2);font-size:1.1875rem}
 @media (min-width:900px){
-  .anim .modo__pin{position:sticky;top:0;height:100vh;padding:0;overflow:clip}
-  .anim .modo__track{display:flex;height:100%;width:max-content;padding-right:12vw;will-change:transform}
-  .anim .modo__open{position:relative;width:62vw;padding:0 0 9vh var(--x);display:flex;align-items:flex-end}
-  .anim .modo__open h2{max-width:7em;font-size:clamp(3rem,7vw,6rem);position:relative;z-index:2}
-  .anim .modo__mono{display:block;position:absolute;height:128vh;width:132vh;top:-14vh;left:26vw;fill:#dcdfe1}
-  .anim .modo__item{margin:0 0 0 7vw;align-self:flex-start;padding-top:17vh;flex:none;position:relative}
-  .anim .modo__item--low{align-self:flex-end;padding:0 0 11vh;margin-left:4vw}
-  .anim .modo__item h3{font-size:min(17vw,36vh);letter-spacing:-.035em}
-  .anim .modo__item p{margin-top:2vh}
-  .anim .modo__item--low h3{padding-bottom:.16em}
-  .anim .modo__pic{margin:0 0 0 5vw;flex:none;position:relative;width:min(34vw,62vh)}
-  .anim .modo__pic--a{align-self:flex-end;height:74vh}
-  .anim .modo__pic--b{align-self:flex-start;height:78vh}
-  .anim .modo__pic img{height:100%;width:124%;max-width:none;aspect-ratio:auto}
-}
-@media (min-width:900px){
-  html:not(.anim) .modo__track{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-  html:not(.anim) .modo__open{grid-column:1/-1}
+  .modo__corpo{display:grid;margin-top:clamp(40px,5vw,80px)}
+  .modo__pic,.modo__lista{grid-area:1/1}
+  .modo__pic{position:sticky;top:12vh;z-index:1;align-self:start;margin-left:36%;width:27%;height:min(68vh,36vw);aspect-ratio:auto}
+  .modo__lista{margin:0;border-bottom:1px solid var(--line)}
+  .modo__lista li{display:grid;grid-template-columns:36fr 27fr 37fr;align-items:center;min-height:max(210px,31vh);padding:0}
+  .modo__lista h3{font-size:clamp(4rem,8.4vw,9rem);letter-spacing:-.035em}
+  .modo__lista p{grid-column:3;margin:0;padding-left:clamp(28px,4vw,76px);font-size:clamp(1.1875rem,1.6vw,1.5rem);line-height:1.5;color:var(--text)}
 }
 
 /* 7. Atendimento */
@@ -249,6 +238,8 @@ html:not(.anim) .portal__quote{min-height:100vh;display:flex;flex-direction:colu
   .passos__list li:nth-child(3){margin-left:41vw}
   .passos__list li:nth-child(4){margin-left:35vw}
 }
+
+.passos__nota{margin-top:clamp(36px,4vw,64px);padding-top:22px;border-top:1px solid var(--line-d);font-size:1.1875rem;color:#e3e7e9}
 
 /* 8. Conteúdos */
 .aviso{background:#fff;padding:var(--y) var(--x);display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(16px,2vw,32px)}
