@@ -55,12 +55,36 @@
   });
   compacto.addEventListener('change', function () { setMenu(false); setSub(false); });
 
+  /* Lista de áreas do Início: a foto acompanha a linha apontada */
+  var fotos = $$('.vitrine__fotos img'), vez = 0;
+  $$('.linhas--areas li').forEach(function (li, i) {
+    function mostra() {
+      var alvo = fotos[i];
+      if (!alvo) return;
+      vez = i;
+      alvo.loading = 'eager';
+      function troca() { if (vez === i) fotos.forEach(function (f) { f.classList.toggle('on', f === alvo); }); }
+      if (alvo.complete) troca(); else alvo.addEventListener('load', troca, { once: true });
+    }
+    li.addEventListener('pointerenter', mostra);
+    li.addEventListener('focusin', mostra);
+  });
+
+  /* Vídeo do escritório: capa com botão; os controles entram ao tocar */
+  $$('[data-video]').forEach(function (box) {
+    var v = $('video', box), b = $('.video__play', box);
+    v.controls = false; b.hidden = false;
+    b.addEventListener('click', function () { b.hidden = true; v.controls = true; v.play(); v.focus(); });
+    v.addEventListener('ended', function () { v.controls = false; v.load(); b.hidden = false; });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (!es[0].isIntersecting) v.pause(); }).observe(v);
+  });
+
   /* Saída rápida da página da Lei Maria da Penha: não deixa a página no botão Voltar */
   var sair = $('#sair');
   if (sair) sair.addEventListener('click', function (e) { e.preventDefault(); location.replace(sair.href); });
 
   /* Botão flutuante: aparece depois da abertura e nunca cobre telefones ou botões do fim da página */
-  var wa = $('.wa'), evita = $$('.sos, .fale, .rodape, .onde__dados, .canal');
+  var wa = $('.wa'), evita = $$('.video, .sos, .fale, .rodape, .onde__dados, .canal');
   function onScroll() {
     var vh = innerHeight, y = scrollY;
     top.classList.toggle('is-stuck', top.getBoundingClientRect().top <= 0 && y > 4);
