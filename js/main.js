@@ -55,21 +55,6 @@
   });
   compacto.addEventListener('change', function () { setMenu(false); setSub(false); });
 
-  /* Lista de áreas do Início: a foto acompanha a linha apontada */
-  var fotos = $$('.vitrine__fotos img'), vez = 0;
-  $$('.linhas--areas li').forEach(function (li, i) {
-    function mostra() {
-      var alvo = fotos[i];
-      if (!alvo) return;
-      vez = i;
-      alvo.loading = 'eager';
-      function troca() { if (vez === i) fotos.forEach(function (f) { f.classList.toggle('on', f === alvo); }); }
-      if (alvo.complete) troca(); else alvo.addEventListener('load', troca, { once: true });
-    }
-    li.addEventListener('pointerenter', mostra);
-    li.addEventListener('focusin', mostra);
-  });
-
   /* Vídeo do escritório: capa com botão; os controles entram ao tocar */
   $$('[data-video]').forEach(function (box) {
     var v = $('video', box), b = $('.video__play', box);
