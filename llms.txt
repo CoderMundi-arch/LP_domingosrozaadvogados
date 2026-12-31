@@ -1,6 +1,6 @@
 # Domingos Roza Advogados
 
-> Escritório de advocacia no Centro de Nova Iguaçu, na Baixada Fluminense, Rio de Janeiro.
+> Escritório de advocacia com sede no Centro de Nova Iguaçu, Rio de Janeiro, e atuação em todo o Brasil.
 
 - Advogada: Gabriela Anaide Domingos Roza
 - Endereço: Av. Governador Roberto Silveira, 470, sala 1309, Ed. Top Commerce, Centro, Nova Iguaçu, RJ
@@ -16,8 +16,8 @@ Direito Criminal e Lei Maria da Penha (Lei nº 11.340/2006).
 ## Áreas de atuação
 Direito Criminal; Família e Sucessões; Consumidor; Previdenciário; Trabalhista; Cível; Tributário; assessoria para Pessoa Jurídica.
 
-## Cidades
-Nova Iguaçu, Belford Roxo, Mesquita, Nilópolis, Queimados e Rio de Janeiro.
+## Abrangência
+Todo o Brasil, com sede em Nova Iguaçu, RJ.
 
 ## Páginas
 - Início: index.html
