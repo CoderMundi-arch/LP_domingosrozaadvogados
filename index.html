@@ -20,8 +20,8 @@
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/images/retratos/abertura-1476.webp" imagesrcset="assets/images/retratos/abertura-800.webp 800w, assets/images/retratos/abertura-1476.webp 1476w" imagesizes="(max-width: 899px) 100vw, 41vw">
-<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="preload" as="image" href="assets/images/abertura/retrato.webp" imagesrcset="assets/images/abertura/retrato-760.webp 760w, assets/images/abertura/retrato.webp 1346w" imagesizes="(max-width: 899px) 92vw, 36vw">
+<link rel="stylesheet" href="css/style.css?v=11">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LegalService", "@id": "https://codermundi-arch.github.io/LP_domingosrozaadvogados/#escritorio", "name": "Domingos Roza Advogados", "legalName": "G.A. Domingos Roza Sociedade Individual", "taxID": "57.827.706/0001-49", "url": "https://codermundi-arch.github.io/LP_domingosrozaadvogados/", "description": "Escritório de advocacia com sede em Nova Iguaçu, Rio de Janeiro, e atuação em todo o Brasil, em diversas áreas do Direito.", "image": "https://codermundi-arch.github.io/LP_domingosrozaadvogados/assets/images/og-escritorio.jpg", "logo": "https://codermundi-arch.github.io/LP_domingosrozaadvogados/assets/icons/apple-touch-icon.png", "telephone": ["+55 21 99439-1218", "+55 21 3742-3913"], "email": "atendimento@domingosrozaadvogados.com.br", "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Governador Roberto Silveira, 470, sala 1309, Ed. Top Commerce", "addressLocality": "Nova Iguaçu", "addressRegion": "RJ", "addressCountry": "BR"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "knowsAbout": ["Direito Criminal", "Direito de Família e Sucessões", "Direito do Consumidor", "Direito Previdenciário", "Direito Trabalhista", "Direito Cível", "Direito Tributário", "Pessoa Jurídica", "Lei Maria da Penha"], "employee": {"@type": "Person", "name": "Gabriela Anaide Domingos Roza", "jobTitle": "Advogada", "identifier": "OAB/RJ 232.102"}, "sameAs": ["https://www.instagram.com/domingosrozaadvogados/"]}, {"@type": "WebSite", "name": "Domingos Roza Advogados", "url": "https://codermundi-arch.github.io/LP_domingosrozaadvogados/", "inLanguage": "pt-BR", "publisher": {"@id": "https://codermundi-arch.github.io/LP_domingosrozaadvogados/#escritorio"}}]}</script>
 </head>
 <body class="home">
@@ -40,13 +40,22 @@
 </header>
 <main id="conteudo">
 <section class="hero">
-  <figure class="hero__foto"><img src="assets/images/retratos/abertura-1476.webp" srcset="assets/images/retratos/abertura-800.webp 800w, assets/images/retratos/abertura-1476.webp 1476w" sizes="(max-width: 899px) 100vw, 41vw" width="1476" height="2000" alt="Dra. Gabriela Anaide Domingos Roza, em retrato de estúdio" fetchpriority="high"></figure>
+  <div class="hero__fundo" aria-hidden="true"><img src="assets/images/abertura/recepcao.webp" width="1920" height="1080" alt=""></div>
+  <figure class="hero__foto"><img src="assets/images/abertura/retrato.webp" srcset="assets/images/abertura/retrato-760.webp 760w, assets/images/abertura/retrato.webp 1346w" sizes="(max-width: 899px) 92vw, 36vw" width="1346" height="1904" alt="Dra. Gabriela Anaide Domingos Roza" fetchpriority="high">
+    <svg class="hero__selo" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="59.5"/><circle cx="60" cy="60" r="37"/><path id="volta" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1 -90 0"/><text><textPath href="#volta" textLength="276">DOMINGOS ROZA ADVOGADOS · NOVA IGUAÇU RJ ·</textPath></text><use href="assets/icons/marca.svg#mono" x="43" y="43.5" width="34" height="33"/></svg>
+  </figure>
   <div class="hero__texto">
-    <h1><span class="ln"><span>Advocacia</span></span> <span class="ln"><span>em diversas áreas</span></span> <span class="ln"><span>do Direito</span></span></h1>
+    <p class="hero__rotulo">Escritório de advocacia</p>
+    <h1><span class="ln"><span>Advocacia</span></span> <span class="ln"><span>em <em>diversas áreas</em></span></span> <span class="ln"><span><em>do Direito</em></span></span></h1>
     <p>Equipe técnica especializada para atendimento a pessoas e empresas. Sede em Nova Iguaçu, RJ, e atuação em todo o Brasil.</p>
-    <div class="acoes"><a class="btn btn--light" href="areas-de-atuacao.html"><span>Áreas de atuação</span></a><a class="link" href="o-escritorio.html"><span>O Escritório</span><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></div>
+    <div class="acoes"><a class="hero__btn" href="areas-de-atuacao.html"><span>Áreas de atuação</span><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></div>
+    <p class="hero__oab"><span>OAB/RJ 232.102</span>Dra. Gabriela Anaide Domingos Roza</p>
   </div>
-  <nav class="hero__areas" aria-label="Áreas em destaque"><ul><li><a href="direito-criminal.html">Direito Criminal</a></li><li><a href="direito-de-familia-e-sucessoes.html">Direito de Família e Sucessões</a></li><li><a href="direito-do-consumidor.html">Direito do Consumidor</a></li><li><a href="direito-previdenciario.html">Direito Previdenciário</a></li><li><a href="direito-trabalhista.html">Direito Trabalhista</a></li><li><a href="direito-civel.html">Direito Cível</a></li><li><a href="direito-tributario.html">Direito Tributário</a></li><li><a href="pessoa-juridica.html">Pessoa Jurídica</a></li></ul></nav>
+</section>
+
+<section class="indice" aria-labelledby="t-indice">
+  <div class="indice__topo"><h2 id="t-indice">Áreas de atuação</h2></div>
+  <ul class="linhas"><li><a href="direito-criminal.html"><h3>Direito Criminal</h3><p>Defesa e acompanhamento em investigações e processos criminais.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-de-familia-e-sucessoes.html"><h3>Direito de Família e Sucessões</h3><p>Questões familiares e transmissão de bens.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-do-consumidor.html"><h3>Direito do Consumidor</h3><p>Descumprimento de contratos e falhas no fornecimento de produtos e serviços.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-previdenciario.html"><h3>Direito Previdenciário</h3><p>Requerimento, revisão e restabelecimento de benefícios.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-trabalhista.html"><h3>Direito Trabalhista</h3><p>Direitos e deveres decorrentes da relação de trabalho.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-civel.html"><h3>Direito Cível</h3><p>Relações contratuais e conflitos entre pessoas ou empresas.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-tributario.html"><h3>Direito Tributário</h3><p>Orientação sobre tributos e defesa em cobranças do poder público.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="pessoa-juridica.html"><h3>Pessoa Jurídica</h3><p>Assessoria jurídica para empresas, na prevenção e na solução de conflitos.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li></ul>
 </section>
 
 <section class="sobre" aria-labelledby="t-sobre">
@@ -56,11 +65,6 @@
     <a class="link" href="o-escritorio.html"><span>Apresentação do escritório</span><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a>
   </div>
   <figure class="sobre__b" data-mask><img src="assets/images/retratos/inicio.webp" width="1200" height="1600" alt="Dra. Gabriela Anaide Domingos Roza, com um livro de direito aberto" loading="lazy" style="object-position:50% 8%"></figure>
-</section>
-
-<section class="indice" aria-labelledby="t-indice">
-  <div class="indice__topo"><h2 id="t-indice">Áreas de atuação</h2></div>
-  <ul class="linhas"><li><a href="direito-criminal.html"><h3>Direito Criminal</h3><p>Defesa e acompanhamento em investigações e processos criminais.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-de-familia-e-sucessoes.html"><h3>Direito de Família e Sucessões</h3><p>Questões familiares e transmissão de bens.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-do-consumidor.html"><h3>Direito do Consumidor</h3><p>Descumprimento de contratos e falhas no fornecimento de produtos e serviços.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-previdenciario.html"><h3>Direito Previdenciário</h3><p>Requerimento, revisão e restabelecimento de benefícios.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-trabalhista.html"><h3>Direito Trabalhista</h3><p>Direitos e deveres decorrentes da relação de trabalho.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-civel.html"><h3>Direito Cível</h3><p>Relações contratuais e conflitos entre pessoas ou empresas.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="direito-tributario.html"><h3>Direito Tributário</h3><p>Orientação sobre tributos e defesa em cobranças do poder público.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li><li><a href="pessoa-juridica.html"><h3>Pessoa Jurídica</h3><p>Assessoria jurídica para empresas, na prevenção e na solução de conflitos.</p><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-arrow"/></svg></a></li></ul>
 </section>
 
 <section class="frente" aria-label="Direito Criminal e Lei Maria da Penha">
@@ -111,6 +115,6 @@
   <div class="rodape__fim"><span>© <span id="ano">2026</span> Domingos Roza Advogados</span><a href="privacidade.html">Privacidade</a><span>Site por CoderMundi</span></div>
 </footer>
 <a class="wa" data-wa href="https://wa.me/5521994391218" aria-label="Conversar com o escritório no WhatsApp"><svg aria-hidden="true"><use href="assets/icons/marca.svg#i-wa"/></svg></a>
-<script src="js/main.js?v=10" defer></script>
+<script src="js/main.js?v=11" defer></script>
 </body>
 </html>
