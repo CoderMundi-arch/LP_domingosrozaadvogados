@@ -217,6 +217,16 @@ body:has(.recesso:not([hidden])) .hero{--hh:clamp(500px,100svh - 125px,1000px)}
 .linhas svg,.grade svg,.ponte svg{width:28px;height:28px;color:var(--ink);transition:transform .25s var(--out),color .2s ease}
 .linhas--curtas h3{font-size:var(--h3)}
 @media (hover:hover) and (pointer:fine){.linhas a:hover,.linhas a:hover p,.linhas a:hover svg{color:#fff}.linhas a:hover::before{opacity:1}.linhas a:hover svg{transform:translateX(6px)}}
+.vitrine{display:grid;grid-template-columns:7fr 5fr;gap:var(--gap);align-items:stretch}
+.vitrine__fotos{position:relative;overflow:hidden;background:var(--ink)}
+.vitrine__fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease}
+.vitrine__fotos img.on{opacity:1}
+.linhas--areas a{grid-template-columns:1fr 28px;padding:17px 0}
+.linhas--areas a::before{content:none}
+.linhas--areas h3{font-size:clamp(1.375rem,1.75vw,1.75rem);transition:color .2s ease}
+.linhas--areas p{grid-row:2}
+.linhas--areas svg{grid-column:2;grid-row:1/3}
+@media (hover:hover) and (pointer:fine){.linhas.linhas--areas a:hover :is(h3,svg){color:var(--ink)}.linhas.linhas--areas a:hover p{color:var(--text-2)}}
 .noticias{display:grid;grid-template-columns:4fr 8fr;gap:var(--gap);padding:var(--y) var(--x);background:var(--paper);align-items:start;overflow:clip}
 .noticias>div p{margin:16px 0 8px;color:var(--text-2)}
 .noticias .link{color:var(--ink)}
@@ -454,6 +464,8 @@ body:has(.recesso:not([hidden])) .hero{--hh:clamp(500px,100svh - 125px,1000px)}
   .noticias,.onde,.fale,.prosa,.modo,.faq,.artigo,.interna,.horas{grid-template-columns:1fr}
   .noticias .linhas a::before{left:calc(var(--x)*-1)}
   .onde__dados{padding:64px var(--x) 48px}
+  .vitrine{grid-template-columns:1fr}
+  .vitrine__fotos{display:none}
   .modo>h2,.faq>h2,.canais,.lateral{position:static}
   .passos ol,.docs,.casos,.grade ul,.canal dl{grid-template-columns:1fr}
   .passos li p{max-width:34em}
